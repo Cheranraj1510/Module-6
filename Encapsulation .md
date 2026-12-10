@@ -24,6 +24,11 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 
 ## 💻 Program
 
+<img width="528" height="225" alt="Screenshot 2026-12-10 113018" src="https://github.com/user-attachments/assets/db19b8bc-5101-43bc-bf26-cef18a3ac6c1" />
+
 ## Output
 
+<img width="277" height="79" alt="Screenshot 2026-12-10 113026" src="https://github.com/user-attachments/assets/b29347aa-881f-4e72-88c1-f1e9f8482532" />
+
 ## Result
+Thus, the Python program to implement encapsulation using private member variables in the Rectangle class was written and executed successfully, and the output was verified.
